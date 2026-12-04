@@ -6,7 +6,7 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   name = "BepInExPack-Valheim";
-  version = "5.4.2351";
+  version = "5.4.2360";
 
   # While BepInEx is open-source, there are no publicly available steps for
   # reproducing the BepInEx Valheim pack.
@@ -14,7 +14,7 @@ stdenv.mkDerivation (finalAttrs: {
     owner = "denikson";
     name = "BepInExPack_Valheim";
     inherit (finalAttrs) version;
-    hash = "sha256-FsUroDyXQ7q1ZSWga9yIwyu71Q+2eBii6aP8Zl7Xt5Q=";
+    hash = "sha256-FIKKqR0OtjTbmGqgjOTVt3lvaUawErouAYXwFg8NTGs=";
   };
 
   # Skip phases that don't apply to prebuilt binaries.
